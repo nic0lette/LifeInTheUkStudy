@@ -11,6 +11,7 @@ import AVFoundation // Import AVFoundation for speech synthesis
 struct ContentView: View {
     @State private var lines: [String] = []
     @State private var currentLineIndex: Int = 0
+    @FocusState private var isFocused: Bool // Add FocusState
     private let speechSynthesizer = AVSpeechSynthesizer()
 
     var body: some View {
@@ -26,19 +27,24 @@ struct ContentView: View {
                 .accessibility(label: Text(currentLineIndex < lines.count ? lines[currentLineIndex] : "Loading..."))
         }
         .padding()
-        .onAppear(perform: loadSpeakText)
+        .onAppear {
+            loadSpeakText()
+            isFocused = true // Request focus on appear
+        }
+        .focusable() // Make the VStack focusable
+        .focused($isFocused) // Bind focus state
         .onKeyPress(.leftArrow) {
             if currentLineIndex > 0 {
                 currentLineIndex -= 1
-                speakCurrentLine()
+            } else {
+                currentLineIndex = lines.count - 1
             }
+            speakCurrentLine()
             return .handled
         }
         .onKeyPress(.rightArrow) {
-            if currentLineIndex < lines.count - 1 {
-                currentLineIndex += 1
-                speakCurrentLine()
-            }
+            currentLineIndex = (currentLineIndex + 1) % lines.count
+            speakCurrentLine()
             return .handled
         }
     }
