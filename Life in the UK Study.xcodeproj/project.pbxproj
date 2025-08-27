@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D823B2FE2E5F5E2700582A1A /* speak.txt in Resources */ = {isa = PBXBuildFile; fileRef = D823B2FD2E5F5E2600582A1A /* speak.txt */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		D85185B22E5F5AD000225107 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,6 +28,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		D823B2FD2E5F5E2600582A1A /* speak.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = speak.txt; sourceTree = "<group>"; };
 		D85185A32E5F5ACF00225107 /* Life in the UK Study.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Life in the UK Study.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D85185B12E5F5AD000225107 /* Life in the UK StudyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Life in the UK StudyTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D85185BB2E5F5AD000225107 /* Life in the UK StudyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Life in the UK StudyUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -75,6 +80,7 @@
 		D851859A2E5F5ACF00225107 = {
 			isa = PBXGroup;
 			children = (
+				D823B2FD2E5F5E2600582A1A /* speak.txt */,
 				D85185A52E5F5ACF00225107 /* Life in the UK Study */,
 				D85185B42E5F5AD000225107 /* Life in the UK StudyTests */,
 				D85185BE2E5F5AD000225107 /* Life in the UK StudyUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D823B2FE2E5F5E2700582A1A /* speak.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
